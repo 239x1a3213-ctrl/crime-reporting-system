@@ -1,0 +1,84 @@
+.dashboard-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: #0f172a;
+  color: white;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Stats */
+.stats-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  background: #1e293b;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card.total {
+  border-left: 5px solid #3b82f6;
+}
+
+.stat-card.pending {
+  border-left: 5px solid #f59e0b;
+}
+
+.stat-card.resolved {
+  border-left: 5px solid #22c55e;
+}
+
+/* Search */
+.search-box input {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 0 auto 25px auto;
+  display: block;
+  border-radius: 8px;
+  border: none;
+}
+
+/* Crime Card */
+.crime-card {
+  background: #1e293b;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.crime-card:hover {
+  transform: scale(1.02);
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.status.resolved {
+  background: #22c55e;
+}
+
+.status.pending {
+  background: #f59e0b;
+}

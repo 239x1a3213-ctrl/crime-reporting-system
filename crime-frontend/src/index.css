@@ -1,0 +1,69 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body Styling ===== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f3f6fb, #dbeafe);
+  min-height: 100vh;
+  color: #1f2937;
+}
+
+/* ===== Smooth Page Animation ===== */
+.page-content {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ===== Fade Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Bootstrap Enhancement ===== */
+
+/* Better container spacing */
+.container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Improve card appearance globally */
+.card {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Improve buttons */
+.btn {
+  border-radius: 25px !important;
+  font-weight: 500;
+  transition: all 0.3s ease !important;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Improve form controls */
+.form-control {
+  border-radius: 10px !important;
+  padding: 10px 12px;
+  transition: 0.3s ease;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.3) !important;
+  border-color: #3b82f6 !important;
+}

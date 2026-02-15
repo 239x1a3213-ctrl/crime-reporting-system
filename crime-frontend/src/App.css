@@ -1,0 +1,81 @@
+/* ===== Root Theme Variables ===== */
+.app {
+  --bg: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --text-color: #1e293b;
+}
+
+.app.dark {
+  --bg: linear-gradient(135deg, #0f172a, #1e293b);
+  --card-bg: rgba(30, 41, 59, 0.8);
+  --text-color: #f1f5f9;
+}
+
+/* ===== Global Layout ===== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  transition: all 0.5s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Page Content ===== */
+.page-content {
+  flex: 1;
+  padding: 40px 20px;
+  animation: fadeIn 0.5s ease-in-out;
+  color: var(--text-color);
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0,0,0,0.1);
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+/* ===== Theme Button ===== */
+.theme-btn {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  transform: rotate(20deg) scale(1.1);
+}
+
+/* ===== Smooth Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
